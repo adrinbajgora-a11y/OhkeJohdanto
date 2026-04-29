@@ -3,6 +3,7 @@ const story = document.getElementById("story");
 const choice1 = document.getElementById("choice1");
 const choice2 = document.getElementById("choice2");
 
+// Alla kaikki "scenet"
 function showScene() {
     if (scene === 1) {
         story.textContent = "You wake up in an alley behind a dumpster. You have no recollection of last night. You look to your left and right. Both directions lead to darkness";
@@ -21,6 +22,8 @@ function showScene() {
         choice1.textContent = "Play again";
         choice2.style.display = "none";
     }
+
+    // Alla nappien painon functiot
 }
 choice1.onclick = function () {
     if (scene === 1) scene = 2;
